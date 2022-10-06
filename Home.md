@@ -54,6 +54,9 @@ Once a leaderboard has been added, then the next step is to customize the trojai
 ## Trojai API
 The TrojAI API is used to interact with the leaderboard, actors in the competition, submissions, and adding new components into the competition. Utilities are also provided to customize new launches into a slurm cluster that has access to all of the metadata within the competition. Most of the components contain managers to help access specific actors, datasets, and submissions.
 
+### Installation
+
+
 ### TrojaiConfig
 ```trojai_config = TrojaiConfig.load_json(trojai_config_filepath)```
 
