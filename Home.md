@@ -36,7 +36,7 @@ Many of these components contain command-line interfaces to interact with their 
     * ```reset-actor```
 
 ### Leaderboard
-- ```python leaderboard.py [init|add-dataset]
+- ```python leaderboard.py [init|add-dataset]```
     * ```init --trojai-config-filepath <trojai_config_filepath> --name <leaderboard_name> --task-name <task_name> [--add-default-datasplit]
         * Initializes a leaderboard. If default datasplits are setup in datasets directory (train, test, sts, holdout), then they will be automatically added to the leaderboard if you specific ```--add-default-datasplit```
         * task_name must be one of the valid tasks listed inside of the Leaderboard. If a new task is needed then the Task abstraction should be used to create that new task.
