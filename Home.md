@@ -31,13 +31,14 @@ Many of these components contain command-line interfaces to interact with their 
 - ```python actor.py [add-actor|remove-actor|reset-actor]```
     * ```add-actor --trojai-config-filepath <trojai_config_filepath> --name <actor_name> --email <email> --poc-email <poc-email> --type <public/performer>```
         * Adds actor to competition
+
     * ```remove-actor --trojai-config-filepath <trojai_config_filepath> --email <actor_email>```
         * Removes actor from competition
     * ```reset-actor```
 
 ### Leaderboard
 - ```python leaderboard.py [init|add-dataset]```
-    * ```init --trojai-config-filepath <trojai_config_filepath> --name <leaderboard_name> --task-name <task_name> [--add-default-datasplit]
+    * ```init --trojai-config-filepath <trojai_config_filepath> --name <leaderboard_name> --task-name <task_name> [--add-default-datasplit]```
         * Initializes a leaderboard. If default datasplits are setup in datasets directory (train, test, sts, holdout), then they will be automatically added to the leaderboard if you specific ```--add-default-datasplit```
         * task_name must be one of the valid tasks listed inside of the Leaderboard. If a new task is needed then the Task abstraction should be used to create that new task.
     * ```add-dataset```
