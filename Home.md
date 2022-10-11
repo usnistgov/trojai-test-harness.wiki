@@ -94,7 +94,7 @@ results_df = leaderboard.load_round_results_csv_into_df() # Loads summary result
 
 ### Submissions
 ```
-submission_manager = SubmissionManager.load_json(submission_filepath, leaderboard_name)
+submission_manager = SubmissionManager.load_json(leaderboard)
 all_actor_submissions = submission_manager.get_submissions_by_actor(actor)
 valid_actor_submissions = submission_manager.gather_submissions(leaderboard, data_split_name, metric_name, target_metric_value, actor)
 
